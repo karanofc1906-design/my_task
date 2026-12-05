@@ -1,0 +1,30 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h2 {
+    color: black;
+}
+
+form {
+    width: 350px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+label {
+    display: inline-block;
+    width: 110px;
+}
+
+input:not([type="radio"]) {
+    padding: 7px;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
